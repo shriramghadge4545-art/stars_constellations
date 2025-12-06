@@ -1,0 +1,14 @@
+{
+  "appTitle": "खगोलीय पूर्वानुमान",
+  "selectDate": "एक तारीख चुनें",
+  "noEvents": "कोई प्रमुख खगोलीय घटना नहीं",
+  "newMoon": "अमावस्या",
+  "firstQuarter": "शुक्ल पक्ष अष्टमी",
+  "fullMoon": "पूर्णिमा",
+  "lastQuarter": "कृष्ण पक्ष अष्टमी",
+  "vernalEquinox": "वसंत विषुव",
+  "summerSolstice": "ग्रीष्म संक्रांति",
+  "autumnalEquinox": "शरद विषुव",
+  "winterSolstice": "शीतकालीन संक्रांति",
+  "meteorShower": "उल्का वर्षा"
+}

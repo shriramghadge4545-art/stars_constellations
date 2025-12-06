@@ -1,6 +1,6 @@
 {
-    "name": "stellarium_app",
-    "short_name": "stellarium_app",
+    "name": "Celestial Forecasting",
+    "short_name": "Celestial",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

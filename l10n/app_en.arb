@@ -1,0 +1,14 @@
+{
+  "appTitle": "Celestial Forecasting",
+  "selectDate": "Select a date",
+  "noEvents": "No major celestial events",
+  "newMoon": "New Moon",
+  "firstQuarter": "First Quarter",
+  "fullMoon": "Full Moon",
+  "lastQuarter": "Last Quarter",
+  "vernalEquinox": "Vernal Equinox",
+  "summerSolstice": "Summer Solstice",
+  "autumnalEquinox": "Autumnal Equinox",
+  "winterSolstice": "Winter Solstice",
+  "meteorShower": "Meteor Shower"
+}
